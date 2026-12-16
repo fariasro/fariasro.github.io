@@ -5,19 +5,27 @@
 # Optional: pdf, doi, url, slides, code, abstract, version_note,
 #   wp (URL) + wp_label (text) -> shows "Earlier version: <wp_label>" for an article that was first a working paper.
 # Items marked "source: online search, to confirm" were not in the CV; review them.
-# Items with "need full author list" end in et al.: replace it with the complete list.
 
-# source: online search, to confirm; need full author list
+# source: online search (RePEc + Banco de la República researcher profile)
+- title: "Explorando las brechas de género en Colombia"
+  authors: ["María Teresa Ramírez-Giraldo", "Karina Acosta-Ordoñez", "Olga Lucía Acosta-Navarro", "Lucía Arango-Lozano", "Fernando Arias-Rodríguez", "Oscar Ávila-Montealegre", "Oscar Reinaldo Becerra-Camargo", "Leonardo Bonilla-Mejía", "Grey Yuliet Ceballos-García", "Luz A. Flórez", "Juan Miguel Gallego-Acevedo", "Luis Armando Galvis-Aponte", "Luis Miguel García-Pulgarín", "Andrés García-Suaza", "Anderson Grajales-Olarte", "Daniela Gualtero-Briceño", "Didier Hermida-Giraldo", "Ana María Iregui-Bohórquez", "Juliana Jaramillo-Echeverri", "Karen Laguna-Ballesteros", "Francisco Javier Lasso-Valderrama", "Daniel Márquez", "Carlos Medina-Durango", "Ligia Alba Melo-Becerra", "María Fernanda Meneses-González", "Juan José Ospina-Tejeiro", "Andrea Otero-Cortés", "Daniel Parra-Amado", "Juana Piñeros-Ruiz", "Christian Posso-Suárez", "Natalia Ramírez-Bustamante", "Mario Andrés Ramos-Veloza", "Jorge Leonardo Rodríguez-Arenas", "Alejandro Sarasti-Sierra", "Bibiana Taboada-Arango", "Ana María Tribín-Uribe", "Juanita Villaveces-Niño"]
+  status: published
+  year: 2026
+  journal: "Revista ESPE - Ensayos Sobre Política Económica, No. 111, 1-125"
+  doi: "10.32468/espe111"
+  url: "https://ideas.repec.org/a/bdr/ensayo/y2025i111p1-125.html"
+
+# source: online search (RePEc), full author list confirmed
 - title: "Características cuantitativas de los ciclos económicos en Colombia"
-  authors: ["Luis E. Arango", "Juan José Ospina", "Fernando Arias-Rodríguez", "et al."]
+  authors: ["Luis E. Arango", "Juan José Ospina", "Fernando Arias-Rodríguez", "Jaime Collazos", "Diana M. Cortázar", "Juan P. Cote", "Julio Escobar", "Aaron Garavito", "Franky Galeano", "Eliana Gonzales", "Camila Gómez", "Anderson Grajales", "David C. López", "Wilmer Martinez", "Nicolás Martinez", "Rocío Mora", "Sara Naranjo", "Antonio Orozco", "Daniel Parra", "Julián Pérez", "José D. Pulido", "Karen L. Pulido", "Carolina Ramírez", "Sergio Restrepo", "José V. Romero", "Nicol Rodríguez", "Norberto Rodríguez", "Diego H. Rodríguez", "Carlos D. Rojas", "Johana Sanabria", "Diego Vásquez"]
   status: published
   year: 2025
   journal: "Revista ESPE - Ensayos Sobre Política Económica, No. 110, 1-139"
   url: "https://ideas.repec.org/a/bdr/ensayo/y2025i110p1-139.html"
 
-# source: online search, to confirm; need full author list
+# source: online search (RePEc), full author list confirmed
 - title: "Barreras de acceso al crédito a pequeños productores agropecuarios en Colombia"
-  authors: ["Karelys Guzmán-Finol", "Andrea Paola Poveda-Olarte", "Clark Granger", "Dairo Estrada", "Valeria Salas", "John Sebastian Tobar-Cruz", "Miguel Sarmiento", "Eduardo Yanquen", "Fernando Arias-Rodríguez", "et al."]
+  authors: ["Karelys Guzmán-Finol", "Andrea Paola Poveda-Olarte", "Clark Granger", "Dairo Estrada", "Valeria Salas", "John Sebastian Tobar-Cruz", "Miguel Sarmiento", "Eduardo Yanquen", "Fernando Arias-Rodríguez", "Jorge Florez-Acosta", "Margarita Gafaro", "Alejandra González", "Alex Pérez", "Camilo Bohorquez-Penuela"]
   status: published
   year: 2025
   journal: "Revista ESPE - Ensayos Sobre Política Económica, No. 109, 1-85"
@@ -76,7 +84,7 @@
   url: "https://ideas.repec.org/a/bdr/ensayo/y2020i93p1-76.html"
 
 - title: "La política fiscal y la estabilización macroeconómica en Colombia"
-  authors: ["Ignacio Lozano-Espitia", "Jesús Bejarano", "Fernando Arias-Rodríguez", "Clark Granger-Castaño", "Andrés González", "Yurany Hernández-Turca", "Franz Hamann", "Martha López", "Juan Manuel Julio-Román", "Juan C. Méndez-Vizcaíno"]
+  authors: ["Ignacio Lozano-Espitia", "Fernando Arias-Rodríguez", "Jesús Bejarano", "Andrés González", "Clark Granger-Castaño", "Franz Hamann", "Yurany Hernández-Turca", "Juan Manuel Julio-Román", "Martha López", "Juan C. Méndez-Vizcaíno", "Jorge Enrique Ramos-Forero", "Hernán Rincón-Castro", "Diego Arturo Rodríguez-Guzmán", "Jorge Hernán Toro-Córdoba", "Héctor M. Zárate-Solano"]
   status: published
   year: 2019
   journal: "Revista ESPE - Ensayos Sobre Política Económica, No. 90, 1-60"
