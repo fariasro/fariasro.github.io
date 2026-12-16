@@ -1,9 +1,7 @@
 # CV highlights shown on the CV page. Edit here; the PDF (files/cv/cv.pdf) is separate.
 # Experience: institution and dates only (no positions, no duty descriptions).
 experience:
-  - { institution: "Banco de la República", dates: "August 2017 - Present" }
-  - { institution: "Banco de la República", dates: "August 2013 - August 2015" }
-  - { institution: "Banco de la República", dates: "November 2009 - August 2013" }
+  - { institution: "Banco de la República", dates: "November 2009 - Present" }
   - { institution: "Banco Davivienda", dates: "April 2008 - November 2009" }
 education:
   - { degree: "Master in Economics", institution: "Duke University, Durham, North Carolina, USA", dates: "2015 - 2017" }
