@@ -1,0 +1,44 @@
+{%- comment -%} One publication. Params: p (entry from papers.yml). {%- endcomment -%}
+{%- assign pp = include.p -%}
+{%- assign me = site.data.profile.name_variants | default: site.data.profile.name -%}
+{%- assign main = pp.pdf -%}
+{%- if main == nil or main == "" -%}{%- assign main = pp.url -%}{%- endif -%}
+{%- if main == nil or main == "" -%}{%- if pp.doi and pp.doi != "" -%}{%- assign main = "https://doi.org/" | append: pp.doi -%}{%- endif -%}{%- endif -%}
+{%- assign venue = pp.journal | default: pp.series | default: pp.publisher -%}
+<article class="paper">
+  <div class="paper-year">{{ pp.year }}</div>
+  <div class="paper-body">
+    <h3 class="paper-title">
+      {%- if main and main != "" -%}<a href="{% include href.html u=main %}">{{ pp.title }}</a>{%- else -%}{{ pp.title }}{%- endif -%}
+    </h3>
+    {%- if pp.authors and pp.authors.size > 0 %}
+    {%- capture alist -%}{%- for a in pp.authors -%}{%- if me contains a -%}<strong>{{ a }}</strong>{%- else -%}{{ a }}{%- endif -%}{%- if forloop.last -%}{%- elsif forloop.rindex == 2 %} and {% else %}, {% endif -%}{%- endfor -%}{%- endcapture -%}
+    {%- assign n = pp.authors.size %}
+    {%- if n > 8 %}
+    {%- assign others = n | minus: 1 %}
+    <div class="paper-authors">
+      {%- if me contains pp.authors.first -%}<strong>{{ pp.authors.first }}</strong> and {{ others }} coauthors
+      {%- else -%}{{ pp.authors.first }} and {{ others }} coauthors, including <strong>{{ site.data.profile.name }}</strong>{%- endif %}
+      <details class="all-authors"><summary>All {{ n }} authors</summary><p>{{ alist }}</p></details>
+    </div>
+    {%- else %}
+    <p class="paper-authors">{{ alist }}</p>
+    {%- endif %}
+    {%- endif %}
+    {%- if venue %}
+    <p class="paper-venue"><em>{{ venue }}</em></p>
+    {%- endif %}
+    <p class="paper-links">
+      {%- if pp.pdf and pp.pdf != "" %}<a class="pill" href="{% include href.html u=pp.pdf %}">PDF</a>{% endif %}
+      {%- if pp.doi and pp.doi != "" %}<a class="pill" href="https://doi.org/{{ pp.doi }}">DOI</a>{% endif %}
+      {%- if pp.url and pp.url != "" and pp.url != main %}<a class="pill" href="{% include href.html u=pp.url %}">Link</a>{% endif %}
+      {%- if pp.slides and pp.slides != "" %}<a class="pill" href="{% include href.html u=pp.slides %}">Slides</a>{% endif %}
+      {%- if pp.code and pp.code != "" %}<a class="pill" href="{% include href.html u=pp.code %}">Code</a>{% endif %}
+      {%- if pp.wp and pp.wp != "" %}<a class="pill pill-quiet" href="{% include href.html u=pp.wp %}">Earlier version: {{ pp.wp_label | default: "working paper" }}</a>{% endif %}
+    </p>
+    {%- if pp.version_note and pp.version_note != "" %}<p class="paper-note">{{ pp.version_note }}</p>{% endif %}
+    {%- if pp.abstract and pp.abstract != "" %}
+    <details class="abstract"><summary>Abstract</summary><p>{{ pp.abstract }}</p></details>
+    {%- endif %}
+  </div>
+</article>

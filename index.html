@@ -3,53 +3,49 @@ title: Home
 permalink: /
 ---
 {%- assign p = site.data.profile %}
-<section class="intro">
-  {%- if p.photo %}
-  <img class="photo" src="{{ p.photo | relative_url }}" alt="Photo of {{ p.name }}" width="160" height="160">
-  {%- endif %}
-  <h1>{{ p.name }}</h1>
-  <p class="position">{% if p.position %}{{ p.position }}<br>{% endif %}
-    {%- if p.affiliation_url %}
-    <a href="{{ p.affiliation_url }}">{{ p.affiliation }}</a>
-    {%- else %}
-    {{ p.affiliation }}
+<section class="hero">
+  <div class="hero-main">
+    {%- if p.photo %}<img class="photo" src="{{ p.photo | relative_url }}" alt="Photo of {{ p.name }}" width="140" height="140">{% endif %}
+    {%- if p.tagline %}<p class="eyebrow">{{ p.tagline }}</p>{% endif %}
+    <h1 class="hero-name">{{ p.name }}</h1>
+    <p class="hero-affil">
+      {%- if p.position %}{{ p.position }}, {% endif -%}
+      {%- if p.affiliation_url %}<a href="{{ p.affiliation_url }}">{{ p.affiliation }}</a>{% else %}{{ p.affiliation }}{% endif -%}
+      {%- if p.location %}<span class="sep" aria-hidden="true">·</span>{{ p.location }}{% endif -%}
+    </p>
+    <div class="bio">{{ p.bio | markdownify }}</div>
+    <div class="actions">
+      {%- if p.cv %}<a class="btn btn-primary" href="{% include href.html u=p.cv %}">Download CV</a>{% endif %}
+      <a class="btn" href="{{ '/research/' | relative_url }}">Research</a>
+      <a class="btn" href="{{ '/teaching/' | relative_url }}">Teaching</a>
+    </div>
+    {%- if p.email_user and p.email_domain %}
+    <p class="email"><span class="label">Email</span> {{ p.email_user }} [at] {{ p.email_domain }}</p>
     {%- endif %}
-  </p>
-  {%- if p.email_user and p.email_domain %}
-  <p class="email">{{ p.email_user }} [at] {{ p.email_domain }}</p>
-  {%- endif %}
-  <div class="bio">{{ p.bio | markdownify }}</div>
+  </div>
+  <aside class="card hero-side">
+    {%- if p.research_interests and p.research_interests.size > 0 %}
+    <h2 class="card-title">Research interests</h2>
+    <ul class="interests">
+      {%- for i in p.research_interests %}<li>{{ i }}</li>{% endfor %}
+    </ul>
+    {%- endif %}
+    {%- if p.links and p.links.size > 0 %}
+    <h2 class="card-title">Profiles</h2>
+    <ul class="profile-links">
+      {%- for l in p.links %}<li><a href="{{ l.url }}" rel="me noopener">{{ l.label }} <span aria-hidden="true">↗</span></a></li>{% endfor %}
+    </ul>
+    {%- endif %}
+  </aside>
 </section>
 
-{%- if p.research_interests and p.research_interests.size > 0 %}
-<section>
-  <h2>Research interests</h2>
-  <ul class="interests">
-    {%- for interest in p.research_interests %}
-    <li>{{ interest }}</li>
-    {%- endfor %}
-  </ul>
+{%- assign recent = site.data.papers | where: "status", "published" | sort: "year" | reverse %}
+{%- if recent.size > 0 %}
+<section class="recent">
+  <h2 class="section-title">Recent publications</h2>
+  {%- for r in recent limit: 4 %}
+  {% include paper.html p=r %}
+  {%- endfor %}
+  <p class="more"><a href="{{ '/research/' | relative_url }}">All publications and working papers →</a></p>
 </section>
 {%- endif %}
-
-{%- if p.links and p.links.size > 0 %}
-<section>
-  <h2>Profiles</h2>
-  <p class="links">
-    {%- for l in p.links %}
-    <a href="{{ l.url }}">{{ l.label }}</a>
-    {%- endfor %}
-  </p>
-</section>
-{%- endif %}
-
-<section>
-  <h2>Quick links</h2>
-  <p class="links">
-    {%- if p.cv %}
-    <a href="{% include href.html u=p.cv %}">CV (PDF)</a>
-    {%- endif %}
-    <a href="{{ '/research/' | relative_url }}">Research</a>
-    <a href="{{ '/teaching/' | relative_url }}">Teaching</a>
-  </p>
-</section>

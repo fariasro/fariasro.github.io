@@ -1,0 +1,11 @@
+{%- assign c = include.c -%}
+<article class="card course-card">
+  {%- if c.level %}<p class="chip">{{ c.level }}</p>{% endif %}
+  <h3 class="course-title">
+    {%- if c.page -%}<a href="{{ '/courses/' | append: c.slug | append: '/' | relative_url }}">{{ c.title }}</a>{%- else -%}{{ c.title }}{%- endif -%}
+  </h3>
+  <p class="course-inst">{% if c.code %}{{ c.code }} · {% endif %}{{ c.institution }}</p>
+  {%- if c.terms %}<p class="course-terms">{{ c.terms | join: " · " }}</p>{% endif %}
+  {%- if c.description %}<p class="course-desc">{{ c.description }}</p>{% endif %}
+  {%- if c.page %}<p class="course-more"><a href="{{ '/courses/' | append: c.slug | append: '/' | relative_url }}">Course materials →</a></p>{% endif %}
+</article>

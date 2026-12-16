@@ -1,45 +1,51 @@
 ---
 title: CV
 permalink: /cv/
+description: "Curriculum vitae."
 ---
-<h1>Curriculum vitae</h1>
 {%- assign cv = site.data.cv %}
-{%- if cv %}
-<h2>Highlights</h2>
-{%- if cv.experience %}
-<h3>Professional experience</h3>
-<ul class="cv-list">
-  {%- for e in cv.experience %}
-  <li>{% if e.position %}{{ e.position }}, {% endif %}{{ e.institution }} <span class="date">{{ e.dates }}</span></li>
-  {%- endfor %}
-</ul>
-{%- endif %}
-{%- if cv.education %}
-<h3>Education</h3>
-<ul class="cv-list">
-  {%- for e in cv.education %}
-  <li>{{ e.degree }}, {{ e.institution }} <span class="date">{{ e.dates }}</span></li>
-  {%- endfor %}
-</ul>
-{%- endif %}
-{%- if cv.awards %}
-<h3>Awards and honors</h3>
-<ul class="cv-list">
-  {%- for a in cv.awards %}
-  <li>{{ a }}</li>
-  {%- endfor %}
-</ul>
-{%- endif %}
-{%- endif %}
 {%- assign p = site.data.profile %}
-{%- if p.cv %}
-<p class="links"><a href="{% include href.html u=p.cv %}" download>Download CV (PDF)</a></p>
-{%- if p.cv_updated %}
-<p><small>Last updated {{ p.cv_updated | date: "%d %b %Y" }}</small></p>
+<header class="page-head">
+  <p class="eyebrow">Curriculum vitae</p>
+  <h1>CV</h1>
+  {%- if p.cv %}
+  <div class="actions">
+    <a class="btn btn-primary" href="{% include href.html u=p.cv %}" download>Download PDF</a>
+    <a class="btn" href="{% include href.html u=p.cv %}">Open in a new tab</a>
+  </div>
+  {%- if p.cv_updated %}<p class="muted">Last updated {{ p.cv_updated | date: "%B %Y" }}</p>{% endif %}
+  {%- endif %}
+</header>
+{%- if cv %}
+<div class="cv-grid">
+  {%- if cv.experience %}
+  <section class="card">
+    <h2 class="card-title">Professional experience</h2>
+    <ul class="timeline">
+      {%- for e in cv.experience %}
+      <li><span class="tl-date">{{ e.dates }}</span><span class="tl-what">{% if e.position %}{{ e.position }}, {% endif %}{{ e.institution }}</span></li>
+      {%- endfor %}
+    </ul>
+  </section>
+  {%- endif %}
+  {%- if cv.education %}
+  <section class="card">
+    <h2 class="card-title">Education</h2>
+    <ul class="timeline">
+      {%- for e in cv.education %}
+      <li><span class="tl-date">{{ e.dates }}</span><span class="tl-what">{{ e.degree }}<br><span class="muted">{{ e.institution }}</span></span></li>
+      {%- endfor %}
+    </ul>
+  </section>
+  {%- endif %}
+</div>
 {%- endif %}
-<object class="cv-embed" data="{% include href.html u=p.cv %}" type="application/pdf" width="100%" height="900">
-  <p>Your browser cannot display the PDF here. <a href="{% include href.html u=p.cv %}">Open the CV</a>.</p>
-</object>
+{%- if p.cv %}
+<div class="pdf-frame">
+  <object data="{% include href.html u=p.cv %}" type="application/pdf" width="100%" height="1000">
+    <p class="pdf-fallback">Your browser cannot show the PDF here. <a href="{% include href.html u=p.cv %}">Open the CV (PDF)</a>.</p>
+  </object>
+</div>
 {%- else %}
 <p>The CV is not available yet.</p>
 {%- endif %}
