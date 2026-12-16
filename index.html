@@ -8,7 +8,7 @@ permalink: /
   <img class="photo" src="{{ p.photo | relative_url }}" alt="Photo of {{ p.name }}" width="160" height="160">
   {%- endif %}
   <h1>{{ p.name }}</h1>
-  <p class="position">{{ p.position }}<br>
+  <p class="position">{% if p.position %}{{ p.position }}<br>{% endif %}
     {%- if p.affiliation_url %}
     <a href="{{ p.affiliation_url }}">{{ p.affiliation }}</a>
     {%- else %}

@@ -4,7 +4,7 @@
 # Quote any title that contains ": ".
 # Optional: pdf, doi, url, slides, code, abstract, version_note,
 #   wp (URL) + wp_label (text) -> shows "Earlier version: <wp_label>" for an article that was first a working paper.
-# Items marked "source: online search, to confirm" were not in the CV; review them.
+# Items marked "source: online search" were found on RePEc/Google Scholar and confirmed by the user.
 
 # source: online search (RePEc + Banco de la República researcher profile)
 - title: "Explorando las brechas de género en Colombia"
@@ -31,7 +31,7 @@
   journal: "Revista ESPE - Ensayos Sobre Política Económica, No. 109, 1-85"
   url: "https://ideas.repec.org/a/bdr/ensayo/y2025i109p1-85.html"
 
-# source: online search, to confirm
+# source: online search (RePEc), confirmed by the user 2026-12-15
 - title: "Inversión en maquinaria y equipo en Colombia y la región: determinantes de largo plazo y efectos del COVID-19 sobre su evolución"
   authors: ["Diego Vásquez-Escobar", "Clark Granger", "Norberto Rodríguez-Niño", "Andrés Sánchez-Jabba", "Carmiña O. Vargas", "Fernando Arias-Rodríguez", "Ignacio Lozano-Espitia"]
   status: published
@@ -41,7 +41,7 @@
   wp: "https://ideas.repec.org/p/bdr/borrec/1235.html"
   wp_label: "Borradores de Economía No. 1235"
 
-# source: online search, to confirm
+# source: online search (RePEc), confirmed by the user 2026-12-15
 - title: "Dinámica y determinantes del consumo de los hogares en Colombia, durante la postpandemia del Covid-19"
   authors: ["Fernando Arias", "Ignacio Lozano", "Clark Granger", "Diego Vásquez", "Carmiña Vargas", "Norberto Rodríguez", "Andrés Sánchez"]
   status: published
@@ -195,7 +195,7 @@
   wp: "https://ideas.repec.org/p/bdr/borrec/717.html"
   wp_label: "Borradores de Economía No. 717"
 
-# source: online search, to confirm
+# source: online search (RePEc), confirmed by the user 2026-12-15
 - title: "Notas de política monetaria y banca central"
   authors: ["Fernando Arias-Rodríguez", "Clark Granger-Castaño", "Andrea Otero-Cortés", "Daniel Parra-Amado", "Julián Parra-Polanía", "Diego Rodríguez-Pinilla"]
   status: book
