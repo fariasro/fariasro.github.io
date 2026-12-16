@@ -1,0 +1,38 @@
+# One entry per course. slug = folder name under courses/ (lowercase, hyphens).
+# current: true -> "Currently teaching"; false -> "Previously taught".
+# page: true  -> the title links to courses/<slug>/ (create that page from the course
+#                template first, see MAINTAINING.md). Without it the course is listed as plain text.
+- slug: forecasting-ai
+  title: "Forecasting Time Series using AI Methodologies"
+  institution: "XVII Bolivian Economists Meeting, Central Bank of Bolivia (remote)"
+  level: "Short course"
+  terms: ["August 2024"]
+  current: false
+
+- slug: topics-econometrics
+  title: "Topics in Econometrics"
+  institution: "Rosario University"
+  level: "Master in Economics"
+  terms: ["January-June 2019"]
+  current: false
+
+- slug: advanced-macroeconomics-i
+  title: "Advanced Macroeconomics I"
+  institution: "Externado University"
+  level: "Master in Economics"
+  terms: ["August-November 2018"]
+  current: false
+
+- slug: econometrics-i
+  title: "Econometrics I"
+  institution: "Rosario University"
+  level: "B.A. in Economics"
+  terms: ["January-December 2018"]
+  current: false
+
+- slug: advanced-econometrics
+  title: "Advanced Econometrics"
+  institution: "Rosario University"
+  level: "Master in Quantitative Finance"
+  terms: ["January-June 2018"]
+  current: false

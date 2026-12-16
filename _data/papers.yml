@@ -1,0 +1,196 @@
+# One entry per paper. Newest first within each status.
+# status: published | forthcoming | working | progress | policy | chapter | book
+# Local files start with "/" (e.g. /files/papers/x.pdf); external links are full URLs.
+# Quote any title that contains ": ".
+# Optional: pdf, doi, url, slides, code, abstract, version_note,
+#   wp (URL) + wp_label (text) -> shows "Earlier version: <wp_label>" for an article that was first a working paper.
+# Items marked "source: online search, to confirm" were not in the CV; review them.
+# Items with "need full author list" end in et al.: replace it with the complete list.
+
+# source: online search, to confirm; need full author list
+- title: "Características cuantitativas de los ciclos económicos en Colombia"
+  authors: ["Luis E. Arango", "Juan José Ospina", "Fernando Arias-Rodríguez", "et al."]
+  status: published
+  year: 2025
+  journal: "Revista ESPE - Ensayos Sobre Política Económica, No. 110, 1-139"
+  url: "https://ideas.repec.org/a/bdr/ensayo/y2025i110p1-139.html"
+
+# source: online search, to confirm; need full author list
+- title: "Barreras de acceso al crédito a pequeños productores agropecuarios en Colombia"
+  authors: ["Karelys Guzmán-Finol", "Andrea Paola Poveda-Olarte", "Clark Granger", "Dairo Estrada", "Valeria Salas", "John Sebastian Tobar-Cruz", "Miguel Sarmiento", "Eduardo Yanquen", "Fernando Arias-Rodríguez", "et al."]
+  status: published
+  year: 2025
+  journal: "Revista ESPE - Ensayos Sobre Política Económica, No. 109, 1-85"
+  url: "https://ideas.repec.org/a/bdr/ensayo/y2025i109p1-85.html"
+
+# source: online search, to confirm
+- title: "Inversión en maquinaria y equipo en Colombia y la región: determinantes de largo plazo y efectos del COVID-19 sobre su evolución"
+  authors: ["Diego Vásquez-Escobar", "Clark Granger", "Norberto Rodríguez-Niño", "Andrés Sánchez-Jabba", "Carmiña O. Vargas", "Fernando Arias-Rodríguez", "Ignacio Lozano-Espitia"]
+  status: published
+  year: 2024
+  journal: "Desarrollo y Sociedad, 98(4), 77-109"
+  url: "https://ideas.repec.org/a/col/000090/021216.html"
+  wp: "https://ideas.repec.org/p/bdr/borrec/1235.html"
+  wp_label: "Borradores de Economía No. 1235"
+
+# source: online search, to confirm
+- title: "Dinámica y determinantes del consumo de los hogares en Colombia, durante la postpandemia del Covid-19"
+  authors: ["Fernando Arias", "Ignacio Lozano", "Clark Granger", "Diego Vásquez", "Carmiña Vargas", "Norberto Rodríguez", "Andrés Sánchez"]
+  status: published
+  year: 2023
+  journal: "Revista de Economía del Rosario, 26(2), 1-36"
+  url: "https://ideas.repec.org/a/col/000151/021316.html"
+  wp: "https://ideas.repec.org/p/bdr/borrec/1242.html"
+  wp_label: "Borradores de Economía No. 1242"
+
+- title: "The Relationship between Fiscal and Monetary Policies in Colombia: An Empirical Exploration of the Credit Channel"
+  authors: ["Ignacio Lozano-Espitia", "Fernando Arias-Rodríguez"]
+  status: published
+  year: 2022
+  journal: "Latin American Journal of Central Banking, 3(4)"
+  doi: "10.1016/j.latcb.2022.100072"
+  url: "https://ideas.repec.org/a/eee/lajcba/v3y2022i4s2666143822000266.html"
+  wp: "https://ideas.repec.org/p/bdr/borrec/1196.html"
+  wp_label: "Borradores de Economía No. 1196"
+
+- title: "How Do the Tax Burden and the Fiscal Space in Latin America Look Like? Evidence through Laffer Curves"
+  authors: ["Ignacio Lozano-Espitia", "Fernando Arias-Rodríguez"]
+  status: published
+  year: 2021
+  journal: "Latin American Economic Review, 30(1), 1-26"
+  wp: "https://ideas.repec.org/p/bdr/borrec/1117.html"
+  wp_label: "Borradores de Economía No. 1117"
+
+- title: "Sistema pensional colombiano: descripción, tendencias demográficas y análisis macroeconómico"
+  authors: ["Julián A. Parra-Polanía", "Fernando Arias-Rodríguez", "Jesús Bejarano", "Martha López", "Juan J. Ospina-Tejeiro", "Julio E. Romero-Prieto", "Eduardo Sarmiento Gómez"]
+  status: published
+  year: 2020
+  journal: "Revista ESPE - Ensayos Sobre Política Económica, No. 96, 1-64"
+  url: "https://ideas.repec.org/a/bdr/ensayo/y2020i96p1-64.html"
+
+- title: "Efectivo y pagos electrónicos"
+  authors: ["Carlos A. Arango-Arango", "Fernando Arias-Rodríguez", "Norberto Rodríguez-Niño", "Nicolás F. Suárez-Ariza", "Héctor M. Zárate-Solano"]
+  status: published
+  year: 2020
+  journal: "Revista ESPE - Ensayos Sobre Política Económica, No. 93, 1-76"
+  url: "https://ideas.repec.org/a/bdr/ensayo/y2020i93p1-76.html"
+
+- title: "La política fiscal y la estabilización macroeconómica en Colombia"
+  authors: ["Ignacio Lozano-Espitia", "Jesús Bejarano", "Fernando Arias-Rodríguez", "Clark Granger-Castaño", "Andrés González", "Yurany Hernández-Turca", "Franz Hamann", "Martha López", "Juan Manuel Julio-Román", "Juan C. Méndez-Vizcaíno"]
+  status: published
+  year: 2019
+  journal: "Revista ESPE - Ensayos Sobre Política Económica, No. 90, 1-60"
+  url: "https://ideas.repec.org/a/bdr/ensayo/y2019i90p1-60.html"
+
+- title: "Productividad total de los factores y eficiencia en el uso de los recursos productivos en Colombia"
+  authors: ["Franz Hamann", "Fernando Arias-Rodríguez", "Jesús Bejarano", "Margarita Gafaro", "Juan C. Méndez-Vizcaíno", "Andrea Paola Poveda-Olarte"]
+  status: published
+  year: 2019
+  journal: "Revista ESPE - Ensayos Sobre Política Económica, No. 89, 1-54"
+  url: "https://ideas.repec.org/a/bdr/ensayo/y2019i89p1-54.html"
+
+- title: "La industria colombiana en el siglo XXI"
+  authors: ["Juan Esteban Carranza", "Jesús Antonio Bejarano Rojas", "Camila Casas", "Alejandra Ximena González-Ramírez", "Stefany Moreno-Burbano", "Fernando Arias-Rodríguez", "Juan Sebastián Vélez-Velásquez"]
+  status: published
+  year: 2018
+  journal: "Revista ESPE - Ensayos Sobre Política Económica, No. 87, 1-69"
+  url: "https://ideas.repec.org/a/bdr/ensayo/y2018i87p1-69.html"
+
+- title: "Las entidades financieras a lo largo del ciclo de negocios: ¿está el ciclo financiero sincronizado con el ciclo de negocios?"
+  authors: ["Fernando Arias-Rodríguez", "Celina Gaitán-Maldonado", "Johanna López-Velandia"]
+  status: published
+  year: 2014
+  journal: "Revista ESPE - Ensayos Sobre Política Económica, 32(75), 28-40"
+  url: "https://ideas.repec.org/a/bdr/ensayo/v32y2014i75p28-40.html"
+  wp: "https://ideas.repec.org/p/bdr/borrec/815.html"
+  wp_label: "Borradores de Economía No. 815"
+
+- title: "Business Cycles in Colombia, 1975-2011"
+  authors: ["Viviana Alfonso", "Luis Arango", "Fernando Arias", "Guillermo Cangrejo", "José Pulido"]
+  status: published
+  year: 2013
+  journal: "Lecturas de Economía, No. 78, 115-149"
+  url: "https://ideas.repec.org/a/lde/journl/y2013i78p115-149.html"
+
+- title: "Determinants of Commodity Prices"
+  authors: ["Luis E. Arango", "Fernando Arias", "Adriana Flórez"]
+  status: published
+  year: 2012
+  journal: "Applied Economics, 44(2), 135-145"
+  doi: "10.1080/00036846.2010.500273"
+  url: "https://ideas.repec.org/a/taf/applec/v44y2012i2p135-145.html"
+
+- title: "Cronología de los ciclos de negocios recientes en Colombia"
+  authors: ["Luis Eduardo Arango", "Fernando Arias", "Luz Adriana Flórez", "Munir Jalil"]
+  status: published
+  year: 2008
+  journal: "Revista Lecturas de Economía"
+  url: "https://ideas.repec.org/a/lde/journl/y2008i68p9-37.html"
+  wp: "https://ideas.repec.org/p/bdr/borrec/461.html"
+  wp_label: "Borradores de Economía No. 461"
+
+- title: "Pensiones y reforma pensional: efectos macroeconómicos del envejecimiento en Colombia"
+  authors: ["Fernando Arias-Rodríguez", "Julián A. Parra-Polanía"]
+  status: working
+  year: 2021
+  series: "Borradores de Economía No. 1173, Banco de la República"
+  url: "https://ideas.repec.org/p/bdr/borrec/1173.html"
+
+- title: "Curvas Laffer de la tributación en Colombia"
+  authors: ["Ignacio Lozano-Espitia", "Fernando Arias-Rodríguez"]
+  status: working
+  year: 2018
+  series: "Borradores de Economía No. 1045, Banco de la República"
+  url: "https://ideas.repec.org/p/bdr/borrec/1045.html"
+
+- title: "Gross Capital Flows and Their Long-Term Determinants for Developing Economies: A Panel Co-integration Approach"
+  authors: ["Fernando Arias", "David Delgado", "Daniel Parra", "Hernán Rincón-Castro"]
+  status: working
+  year: 2016
+  series: "Borradores de Economía No. 932, Banco de la República"
+  url: "https://ideas.repec.org/p/bdr/borrec/932.html"
+
+- title: "Ciclos de negocios en Colombia: 1980-2010"
+  authors: ["Viviana Alejandra Alfonso", "Luis Eduardo Arango", "Fernando Arias", "José David Pulido"]
+  status: working
+  year: 2011
+  series: "Borradores de Economía No. 651, Banco de la República"
+  url: "https://ideas.repec.org/p/bdr/borrec/651.html"
+
+- title: "Trends, Fluctuations, and Determinants of Commodity Prices"
+  authors: ["Luis Eduardo Arango", "Fernando Arias", "Luz Adriana Flórez"]
+  status: working
+  year: 2008
+  series: "Borradores de Economía No. 521, Banco de la República"
+  url: "https://ideas.repec.org/p/bdr/borrec/521.html"
+
+- title: "Cronología de los ciclos de crecimiento recientes en Colombia"
+  authors: ["Luis Eduardo Arango", "Fernando Arias", "Luz Adriana Flórez"]
+  status: working
+  year: 2007
+  series: "Borradores de Economía No. 464, Banco de la República"
+  url: "https://ideas.repec.org/p/bdr/borrec/464.html"
+
+- title: "Las entidades financieras a lo largo del ciclo de negocios: ¿es el ciclo financiero sensible al ciclo de negocios?"
+  authors: ["Fernando Arias-Rodríguez", "Celina Gaitán-Maldonado", "Johanna López-Velandia"]
+  status: chapter
+  year: 2015
+  series: "Chapter 5 (pp. 107-142) in J. E. Gómez-González and J. N. Ojeda-Joya (eds.), Política monetaria y estabilidad financiera en economías pequeñas y abiertas, Banco de la República"
+  url: "https://ideas.repec.org/h/bdr/bdrcap/2015-11-107-142.html"
+
+- title: "¿Responden los diferentes tipos de flujos de capitales a los mismos fundamentos y en el mismo grado? Evidencia reciente para países emergentes"
+  authors: ["Fernando Arias", "Daniel Parra-Amado", "Daira Garrido"]
+  status: chapter
+  year: 2013
+  series: "Chapter 2 (pp. 53-81) in H. Rincón-Castro and A. M. Velasco (eds.), Flujos de capitales, choques externos y respuestas de política en países emergentes, Banco de la República"
+  url: "https://ideas.repec.org/h/bdr/bdrcap/2013-09-53-81.html"
+  wp: "https://ideas.repec.org/p/bdr/borrec/717.html"
+  wp_label: "Borradores de Economía No. 717"
+
+# source: online search, to confirm
+- title: "Notas de política monetaria y banca central"
+  authors: ["Fernando Arias-Rodríguez", "Clark Granger-Castaño", "Andrea Otero-Cortés", "Daniel Parra-Amado", "Julián Parra-Polanía", "Diego Rodríguez-Pinilla"]
+  status: book
+  year: 2025
+  series: "Banco de la República, ISBN 9789586644976"
+  url: "https://ideas.repec.org/b/bdr/bdrlib/2025-isbn9789586644976.html"

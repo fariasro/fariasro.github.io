@@ -1,0 +1,57 @@
+---
+title: Research
+permalink: /research/
+---
+<h1>Research</h1>
+{%- assign statuses = "published|forthcoming|working|progress|policy|chapter|book" | split: "|" %}
+{%- assign labels = "Journal articles|Forthcoming|Working papers|Work in progress|Policy papers|Book chapters|Books" | split: "|" %}
+{%- for st in statuses %}
+{%- assign group = site.data.papers | where: "status", st %}
+{%- if group.size > 0 %}
+<section class="paper-group">
+  <h2>{{ labels[forloop.index0] }}</h2>
+  {%- for p in group %}
+  {%- assign main = p.pdf %}
+  {%- if main == nil or main == "" %}{% assign main = p.url %}{% endif %}
+  {%- if main == nil or main == "" %}{% if p.doi and p.doi != "" %}{% assign main = "https://doi.org/" | append: p.doi %}{% endif %}{% endif %}
+  {%- assign venue = p.journal | default: p.series %}
+  <article class="paper">
+    <h3 class="title">
+      {%- if main and main != "" %}<a href="{% include href.html u=main %}">{{ p.title }}</a>{% else %}{{ p.title }}{% endif -%}
+    </h3>
+    {%- if p.authors and p.authors.size > 0 %}
+    <p class="authors">{% for a in p.authors %}{{ a }}{% if forloop.last %}{% elsif forloop.rindex == 2 %} and {% else %}, {% endif %}{% endfor %}</p>
+    {%- endif %}
+    {%- if venue or p.year %}
+    <p class="venue">{% if venue %}<em>{{ venue }}</em>{% endif %}{% if venue and p.year %}, {% endif %}{{ p.year }}</p>
+    {%- endif %}
+    {%- assign has_links = false %}
+    {%- if p.pdf and p.pdf != "" %}{% assign has_links = true %}{% endif %}
+    {%- if p.doi and p.doi != "" %}{% assign has_links = true %}{% endif %}
+    {%- if p.slides and p.slides != "" %}{% assign has_links = true %}{% endif %}
+    {%- if p.code and p.code != "" %}{% assign has_links = true %}{% endif %}
+    {%- if has_links %}
+    <p class="links">
+      {%- if p.pdf and p.pdf != "" %}<a href="{% include href.html u=p.pdf %}">PDF</a>{% endif %}
+      {%- if p.doi and p.doi != "" %} <a href="https://doi.org/{{ p.doi }}">DOI</a>{% endif %}
+      {%- if p.slides and p.slides != "" %} <a href="{% include href.html u=p.slides %}">Slides</a>{% endif %}
+      {%- if p.code and p.code != "" %} <a href="{% include href.html u=p.code %}">Code</a>{% endif %}
+    </p>
+    {%- endif %}
+    {%- if p.wp and p.wp != "" %}
+    <p class="version-note"><small>Earlier version: <a href="{% include href.html u=p.wp %}">{{ p.wp_label | default: "working paper" }}</a></small></p>
+    {%- endif %}
+    {%- if p.version_note and p.version_note != "" %}
+    <p class="version-note"><small>{{ p.version_note }}</small></p>
+    {%- endif %}
+    {%- if p.abstract and p.abstract != "" %}
+    <details>
+      <summary>Abstract</summary>
+      <p>{{ p.abstract }}</p>
+    </details>
+    {%- endif %}
+  </article>
+  {%- endfor %}
+</section>
+{%- endif %}
+{%- endfor %}

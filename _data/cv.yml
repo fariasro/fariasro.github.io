@@ -1,0 +1,15 @@
+# CV highlights shown on the CV page. Edit here; the PDF (files/cv/cv.pdf) is separate.
+# Experience: position, institution and dates only (no duty descriptions).
+experience:
+  - { position: "Senior Professional", institution: "Banco de la República", dates: "August 2017 - Present" }
+  - { position: "Specialized Professional", institution: "Banco de la República", dates: "August 2013 - August 2015" }
+  - { position: "Professional", institution: "Banco de la República", dates: "November 2009 - August 2013" }
+  - { position: "Professional", institution: "Banco Davivienda", dates: "April 2008 - November 2009" }
+education:
+  - { degree: "Master in Economics", institution: "Duke University, Durham, North Carolina, USA", dates: "2015 - 2017" }
+  - { degree: "Bachelor in Economics", institution: "National University of Colombia, Bogotá", dates: "2002 - 2008" }
+awards:
+  - "Technical Deputy Best Employee, 2012 and 2023. Banco de la República"
+  - "M.A. Merit Scholar Award, Spring 2017, Duke University"
+  - "M.A. Merit Scholar Award, Fall 2016, Duke University"
+  - "Full Tuition Reimbursement, Semester II 2006, National University of Colombia"

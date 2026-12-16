@@ -1,0 +1,55 @@
+---
+title: Home
+permalink: /
+---
+{%- assign p = site.data.profile %}
+<section class="intro">
+  {%- if p.photo %}
+  <img class="photo" src="{{ p.photo | relative_url }}" alt="Photo of {{ p.name }}" width="160" height="160">
+  {%- endif %}
+  <h1>{{ p.name }}</h1>
+  <p class="position">{{ p.position }}<br>
+    {%- if p.affiliation_url %}
+    <a href="{{ p.affiliation_url }}">{{ p.affiliation }}</a>
+    {%- else %}
+    {{ p.affiliation }}
+    {%- endif %}
+  </p>
+  {%- if p.email_user and p.email_domain %}
+  <p class="email">{{ p.email_user }} [at] {{ p.email_domain }}</p>
+  {%- endif %}
+  <div class="bio">{{ p.bio | markdownify }}</div>
+</section>
+
+{%- if p.research_interests and p.research_interests.size > 0 %}
+<section>
+  <h2>Research interests</h2>
+  <ul class="interests">
+    {%- for interest in p.research_interests %}
+    <li>{{ interest }}</li>
+    {%- endfor %}
+  </ul>
+</section>
+{%- endif %}
+
+{%- if p.links and p.links.size > 0 %}
+<section>
+  <h2>Profiles</h2>
+  <p class="links">
+    {%- for l in p.links %}
+    <a href="{{ l.url }}">{{ l.label }}</a>
+    {%- endfor %}
+  </p>
+</section>
+{%- endif %}
+
+<section>
+  <h2>Quick links</h2>
+  <p class="links">
+    {%- if p.cv %}
+    <a href="{% include href.html u=p.cv %}">CV (PDF)</a>
+    {%- endif %}
+    <a href="{{ '/research/' | relative_url }}">Research</a>
+    <a href="{{ '/teaching/' | relative_url }}">Teaching</a>
+  </p>
+</section>

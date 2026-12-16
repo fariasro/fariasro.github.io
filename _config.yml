@@ -1,0 +1,13 @@
+# Site settings. The content itself lives in _data/*.yml.
+title: "Fernando Arias-Rodríguez"
+description: "Economist at Banco de la República (Central Bank of Colombia)"
+url: "https://fariasro.github.io"
+baseurl: ""            # "" for fariasro.github.io; "/repo-name" for any other repo
+lang: en
+markdown: kramdown
+exclude: [README.md, MAINTAINING.md]
+defaults:
+  - scope: { path: "" }
+    values: { layout: default }
+  - scope: { path: "courses" }
+    values: { layout: course }

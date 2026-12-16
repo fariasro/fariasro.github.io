@@ -1,0 +1,154 @@
+/* Change colours and fonts here. No external fonts, no JavaScript. */
+:root {
+  --bg: #fdfcf9;
+  --text: #222;
+  --muted: #666;
+  --accent: #1f5a99;
+  --border: #ddd8cc;
+  --pill-bg: #eef2f7;
+  --font-body: "Iowan Old Style", Georgia, "Times New Roman", serif;
+  --font-ui: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --column: 46rem;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #17181a;
+    --text: #e6e4df;
+    --muted: #a09d96;
+    --accent: #8ab4e8;
+    --border: #35363a;
+    --pill-bg: #25282d;
+  }
+}
+
+* { box-sizing: border-box; }
+
+html { font-size: 100%; }
+
+body {
+  margin: 0;
+  padding: 0 1.25rem;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-body);
+  font-size: 1.1rem;
+  line-height: 1.65;
+}
+
+.site-header, main, .site-footer {
+  max-width: var(--column);
+  margin-left: auto;
+  margin-right: auto;
+}
+
+a { color: var(--accent); text-underline-offset: 0.15em; }
+a:hover { text-decoration-thickness: 2px; }
+a:focus-visible, summary:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 2px;
+  border-radius: 2px;
+}
+
+h1, h2, h3, .site-header, .site-footer, .links, .meta, summary {
+  font-family: var(--font-ui);
+}
+h1 { font-size: 1.9rem; line-height: 1.2; margin: 1.5rem 0 0.5rem; }
+h2 { font-size: 1.2rem; margin: 2.2rem 0 0.6rem; padding-bottom: 0.25rem; border-bottom: 1px solid var(--border); }
+h3 { font-size: 1.05rem; line-height: 1.35; margin: 0 0 0.2rem; }
+
+/* Header */
+.site-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.5rem 1.5rem;
+  padding: 1.25rem 0 0.9rem;
+  border-bottom: 1px solid var(--border);
+}
+.site-name { font-weight: 700; font-size: 1.15rem; color: var(--text); text-decoration: none; }
+.site-header nav { display: flex; flex-wrap: wrap; gap: 0.25rem 1.1rem; }
+.site-header nav a { text-decoration: none; color: var(--muted); font-size: 0.95rem; padding: 0.1rem 0; }
+.site-header nav a:hover { color: var(--accent); }
+.site-header nav a[aria-current="page"] { color: var(--text); border-bottom: 2px solid var(--accent); }
+
+main { padding-bottom: 2rem; }
+
+/* Home */
+.intro::after { content: ""; display: block; clear: both; }
+.photo {
+  display: block;
+  width: 160px;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 50%;
+  margin: 1.5rem 0 0.5rem;
+}
+@media (min-width: 40rem) {
+  .photo { float: right; margin: 1.5rem 0 1rem 1.5rem; }
+}
+.position { color: var(--muted); margin-top: 0; }
+.email { font-family: var(--font-ui); font-size: 0.95rem; }
+.interests { padding-left: 1.2rem; }
+
+/* Links as pills */
+.links { display: flex; flex-wrap: wrap; gap: 0.4rem; margin: 0.4rem 0; }
+.links a {
+  display: inline-block;
+  padding: 0.1rem 0.7rem;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: var(--pill-bg);
+  font-size: 0.8rem;
+  font-variant: small-caps;
+  letter-spacing: 0.04em;
+  text-decoration: none;
+}
+.links a:hover { border-color: var(--accent); }
+
+/* Papers */
+.paper { margin: 0 0 1.6rem; }
+.paper p { margin: 0.15rem 0; }
+.paper .authors { color: var(--muted); }
+.version-note { color: var(--muted); }
+
+details { margin: 0.4rem 0; }
+summary { cursor: pointer; font-size: 0.85rem; color: var(--accent); }
+details[open] > summary { margin-bottom: 0.3rem; }
+details p { padding-left: 0.9rem; border-left: 3px solid var(--border); font-size: 1rem; }
+
+/* Teaching and courses */
+.courses { list-style: none; padding: 0; }
+.courses li { margin: 0 0 0.9rem; }
+.courses .meta, .course .meta { display: block; color: var(--muted); font-size: 0.85rem; }
+.materials ul { padding-left: 1.2rem; }
+.materials .date, .materials .note { color: var(--muted); font-size: 0.85rem; font-family: var(--font-ui); }
+.back { font-family: var(--font-ui); font-size: 0.9rem; }
+
+.cv-embed { border: 1px solid var(--border); margin-top: 1rem; }
+
+/* Footer */
+.site-footer {
+  margin-top: 2rem;
+  padding: 1rem 0 2rem;
+  border-top: 1px solid var(--border);
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+
+@media (max-width: 30rem) {
+  body { font-size: 1.02rem; }
+  h1 { font-size: 1.6rem; }
+}
+
+@media print {
+  :root { --bg: #fff; --text: #000; --muted: #333; --accent: #000; --border: #999; --pill-bg: #fff; }
+  .site-header nav, .cv-embed, .photo { display: none; }
+  a { text-decoration: none; }
+  body { font-size: 11pt; padding: 0; }
+}
+
+/* CV highlights */
+.cv-list { padding-left: 1.2rem; }
+.cv-list .date { color: var(--muted); font-size: 0.85rem; font-family: var(--font-ui); white-space: nowrap; }

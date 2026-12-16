@@ -1,0 +1,26 @@
+# Who you are. Shown on the home page and in the header.
+name: "Fernando Arias-Rodríguez"
+position: "Senior Professional"
+affiliation: "Banco de la República (Central Bank of Colombia)"
+affiliation_url: "https://www.banrep.gov.co/en"
+email_user: "fariasr"            # shown as fariasr [at] gmail.com (not a harvestable link)
+email_domain: "gmail.com"
+bio: >
+  I am an economist at the Banco de la República (Central Bank of Colombia) in Bogotá,
+  with a Master in Economics from Duke University. My research focuses on fiscal and
+  monetary policy, demography and the macroeconomy, pensions, and monetary aggregates,
+  with applications to Colombia and Latin America.
+research_interests:
+  - Fiscal policy and tax revenue (Laffer curves, fiscal space)
+  - Interaction of fiscal and monetary policy
+  - Demography, aging and pensions
+  - Monetary aggregates, cash and payments
+  - Business cycles and capital flows
+  - Forecasting and time-series econometrics
+cv: "/files/cv/cv.pdf"
+cv_updated: 2026-12-15
+links:                           # add SSRN, GitHub, LinkedIn when known
+  - { label: "Google Scholar", url: "https://scholar.google.com/citations?user=OLcQ8l0AAAAJ" }
+  - { label: "RePEc/IDEAS", url: "https://ideas.repec.org/f/par495.html" }
+  - { label: "ORCID", url: "https://orcid.org/0000-0001-7646-1231" }
+  - { label: "Banco de la República profile", url: "https://investiga.banrep.gov.co/es/profile/1005" }

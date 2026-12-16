@@ -1,0 +1,35 @@
+---
+title: Teaching
+permalink: /teaching/
+---
+<h1>Teaching</h1>
+{%- assign now_courses = site.data.courses | where: "current", true %}
+{%- assign past_courses = site.data.courses | where_exp: "c", "c.current != true" %}
+
+{%- if now_courses.size > 0 %}
+<section>
+  <h2>Currently teaching</h2>
+  <ul class="courses">
+    {%- for c in now_courses %}
+    <li>
+      {% if c.page %}<a href="{{ '/courses/' | append: c.slug | append: '/' | relative_url }}">{{ c.title }}</a>{% else %}{{ c.title }}{% endif %}
+      <span class="meta">{% if c.code %}{{ c.code }} &middot; {% endif %}{{ c.institution }}{% if c.level %} &middot; {{ c.level }}{% endif %}{% if c.terms %} &middot; {{ c.terms | join: ", " }}{% endif %}</span>
+    </li>
+    {%- endfor %}
+  </ul>
+</section>
+{%- endif %}
+
+{%- if past_courses.size > 0 %}
+<section>
+  <h2>Previously taught</h2>
+  <ul class="courses">
+    {%- for c in past_courses %}
+    <li>
+      {% if c.page %}<a href="{{ '/courses/' | append: c.slug | append: '/' | relative_url }}">{{ c.title }}</a>{% else %}{{ c.title }}{% endif %}
+      <span class="meta">{% if c.code %}{{ c.code }} &middot; {% endif %}{{ c.institution }}{% if c.level %} &middot; {{ c.level }}{% endif %}{% if c.terms %} &middot; {{ c.terms | join: ", " }}{% endif %}</span>
+    </li>
+    {%- endfor %}
+  </ul>
+</section>
+{%- endif %}

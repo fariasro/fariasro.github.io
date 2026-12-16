@@ -1,0 +1,45 @@
+---
+layout: default
+---
+{%- assign c = site.data.courses | where: "slug", page.course | first %}
+<article class="course">
+  <p class="back"><a href="{{ '/teaching/' | relative_url }}">&larr; Teaching</a></p>
+  <h1>{{ c.title | default: page.title }}</h1>
+  <p class="meta">
+    {%- if c.code %}{{ c.code }} &middot; {% endif -%}
+    {{ c.institution }}
+    {%- if c.level %} &middot; {{ c.level }}{% endif -%}
+    {%- if c.terms %} &middot; {{ c.terms | join: ", " }}{% endif -%}
+  </p>
+  {%- if c.description %}
+  <p>{{ c.description }}</p>
+  {%- endif %}
+
+  {{ content }}
+
+  {%- for section in page.materials %}
+  {%- assign shown = section.items | where_exp: "i", "i.hidden != true" %}
+  {%- if shown.size > 0 %}
+  <section class="materials">
+    <h2>{{ section.section }}</h2>
+    <ul>
+      {%- for item in shown %}
+      <li>
+        {%- if item.file %}
+        <a href="{{ page.url | append: 'files/' | append: item.file | relative_url }}">{{ item.title }}</a>
+        {%- elsif item.url %}
+        <a href="{% include href.html u=item.url %}">{{ item.title }}</a>
+        {%- else %}
+        {{ item.title }}
+        {%- endif %}
+        {%- if item.date %} <span class="date">{{ item.date | date: "%d %b %Y" }}</span>{% endif %}
+        {%- if item.note %} <span class="note">{{ item.note }}</span>{% endif %}
+      </li>
+      {%- endfor %}
+    </ul>
+  </section>
+  {%- endif %}
+  {%- endfor %}
+
+  <p class="back"><a href="{{ '/teaching/' | relative_url }}">&larr; Back to Teaching</a></p>
+</article>
