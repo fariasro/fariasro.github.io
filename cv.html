@@ -10,7 +10,7 @@ permalink: /cv/
 <h3>Professional experience</h3>
 <ul class="cv-list">
   {%- for e in cv.experience %}
-  <li>{{ e.position }}, {{ e.institution }} <span class="date">{{ e.dates }}</span></li>
+  <li>{% if e.position %}{{ e.position }}, {% endif %}{{ e.institution }} <span class="date">{{ e.dates }}</span></li>
   {%- endfor %}
 </ul>
 {%- endif %}
